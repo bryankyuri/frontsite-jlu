@@ -15,6 +15,9 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,
+        navigateFallback: null,
+        navigateFallbackDenylist: [/^\/api/],
+        disableDevLogs: true,
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
@@ -89,7 +92,7 @@ export default defineConfig({
         ]
       },
       manifest: {
-        name: 'Parallel Studio',
+        name: 'Jasa Laksa Utama',
         short_name: 'Parallel',
         description: 'Independent post-production house for color grading, motion graphics, and CGI',
         start_url: '/',
@@ -121,14 +124,15 @@ export default defineConfig({
             src: '/hero-banner-about.png',
             sizes: '1280x720',
             type: 'image/png',
-            label: 'Parallel Studio About Page'
+            label: 'Jasa Laksa Utama About Page'
           }
         ]
       },
       devOptions: {
-        enabled: true,
+        enabled: false,  // Disable PWA in development to remove annoying workbox logs
         type: 'module',
         navigateFallback: 'index.html',
+        suppressWarnings: true,
       },
     }),
   ],

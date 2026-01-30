@@ -1,0 +1,211 @@
+{
+  "categories": [
+    {
+      "id": "crushing",
+      "name": "Crushing, Screening & Processing Equipment",
+      "description": "Core machinery for material size reduction, sorting, and processing in mining and bulk handling.",
+      "products": [
+        {
+          "id": 1,
+          "name": "DOUBLE ROLL CRUSHER",
+          "capacity": "30 TPH to 1000 TPH, Product sizing guaranteed (+95%)",
+          "detailSpecs": "All Crusher are machined rolls to which the crusher segments are bolted. The advantage is that even at remote jobsites, replacement can be done easily with simple tools. All moving parts are protected and supported by robust, heavy frames which are thoroughly tested and proven in remote coal mining applications.",
+          "images": [
+            "/prd-1.png",
+            "/prd-1.png",
+            "/prd-1.png",
+            "/prd-1.png"
+          ],
+          "isExpandable": true,
+          "tags": ["crusher", "coal", "mining", "heavy-duty", "roll-crusher", "size-reduction"]
+        },
+        {
+          "id": 2,
+          "name": "VIBRATING SCREEN 150TPH",
+          "capacity": "150 TPH capacity",
+          "detailSpecs": "High-efficiency vibrating screen designed for precise material separation with multiple deck configurations available for various screening applications.",
+          "images": [
+            "/prd-1.png",
+            "/prd-1.png",
+            "/prd-1.png"
+            
+          ],
+          "isExpandable": false,
+          "tags": ["screen", "vibrating", "screening", "separation", "coal", "ore"]
+        },
+        {
+          "id": 3,
+          "name": "ROLLER SCREEN",
+          "capacity": "Customizable capacity",
+          "detailSpecs": "Robust roller screen system for continuous material processing with self-cleaning action and minimal maintenance requirements.",
+          "images": ["/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["screen", "roller", "self-cleaning", "continuous", "low-maintenance"]
+        },
+        {
+          "id": 4,
+          "name": "HOPPER + VIB. GRIZZLY FEEDER",
+          "capacity": "Variable capacity configurations",
+          "detailSpecs": "Combined hopper and vibrating grizzly feeder for efficient material feeding and pre-screening of oversized materials.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["feeder", "hopper", "vibrating", "grizzly", "pre-screening"]
+        },
+        {
+          "id": 5,
+          "name": "HOPPER + BELT FEEDER",
+          "capacity": "Adjustable feed rates",
+          "detailSpecs": "Integrated hopper and belt feeding system for controlled material discharge and consistent feed rates.",
+          "images": ["/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["feeder", "hopper", "belt", "controlled-discharge", "consistent"]
+        },
+        {
+          "id": 6,
+          "name": "APRON FEEDER",
+          "capacity": "Heavy-duty feeding",
+          "detailSpecs": "Apron feeder for heavy and abrasive materials with robust pan construction and reliable drive systems.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["feeder", "apron", "heavy-duty", "abrasive", "robust"]
+        },
+        {
+          "id": 7,
+          "name": "VIBRATING FEEDER",
+          "capacity": "Controlled feeding",
+          "detailSpecs": "Precision vibrating feeder for consistent material flow control in crushing and screening applications.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["feeder", "vibrating", "precision", "flow-control", "crushing"]
+        },
+        {
+          "id": 8,
+          "name": "TROUGH BELT",
+          "capacity": "High-volume conveying",
+          "detailSpecs": "Trough belt conveyor system for bulk material transport with various widths and configurations available.",
+          "images": ["/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["conveyor", "belt", "trough", "bulk-transport", "high-volume"]
+        },
+        {
+          "id": 9,
+          "name": "CLEATED BELT",
+          "capacity": "Inclined conveying",
+          "detailSpecs": "Cleated belt for steep angle material transport, preventing material rollback on inclined sections.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["conveyor", "belt", "cleated", "inclined", "steep-angle"]
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "name": "Components, Parts & Accessories",
+      "description": "Spare parts, wear components, and accessories to maintain, repair, or optimize equipment performance.",
+      "products": [
+        {
+          "id": 10,
+          "name": "CRUSHER SEGMENTS",
+          "capacity": "Various sizes available",
+          "detailSpecs": "Replacement crusher segments manufactured to OEM specifications with hardened tooth profiles for extended wear life.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["parts", "crusher", "segments", "replacement", "oem", "wear-parts"]
+        },
+        {
+          "id": 11,
+          "name": "CONVEYOR BELTS",
+          "capacity": "Custom widths and lengths",
+          "detailSpecs": "High-quality conveyor belting for all applications including steel cord, fabric, and specialty heat-resistant belts.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["parts", "belt", "conveyor", "steel-cord", "fabric", "heat-resistant"]
+        },
+        {
+          "id": 12,
+          "name": "IDLERS & ROLLERS",
+          "capacity": "Standard and custom",
+          "detailSpecs": "Durable idlers and rollers for conveyor systems with sealed bearings and corrosion-resistant coatings.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["parts", "idlers", "rollers", "bearings", "conveyor", "corrosion-resistant"]
+        },
+        {
+          "id": 13,
+          "name": "PULLEYS & DRUMS",
+          "capacity": "All diameters",
+          "detailSpecs": "Precision-engineered pulleys and drums with lagging options for optimal belt traction and wear resistance.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["parts", "pulleys", "drums", "lagging", "traction", "precision"]
+        }
+      ]
+    },
+    {
+      "id": "structural",
+      "name": "Structural & Sampling Solutions",
+      "description": "Supportive frameworks and specialized systems for material sampling and structural integration",
+      "products": [
+        {
+          "id": 14,
+          "name": "SAMPLING SYSTEMS",
+          "capacity": "Automated sampling",
+          "detailSpecs": "Automated sampling systems for quality control and analysis with cross-stream and falling-stream configurations.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["sampling", "automated", "quality-control", "analysis", "cross-stream"]
+        },
+        {
+          "id": 15,
+          "name": "STEEL STRUCTURES",
+          "capacity": "Custom engineering",
+          "detailSpecs": "Structural steel frameworks for conveyor support designed to withstand heavy loads and harsh environments.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["structural", "steel", "framework", "support", "heavy-duty", "custom"]
+        },
+        {
+          "id": 16,
+          "name": "GANTRIES & PLATFORMS",
+          "capacity": "Access solutions",
+          "detailSpecs": "Safe access gantries and maintenance platforms with anti-slip surfaces and safety railings compliant with industry standards.",
+          "images": ["/prd-1.png", "/prd-1.png", "/prd-1.png", "/prd-1.png"],
+          "isExpandable": false,
+          "tags": ["structural", "gantry", "platform", "access", "safety", "maintenance"]
+        }
+      ]
+    }
+  ],
+  "industries": [
+    { "id": 1, "name": "123 Company", "image": "/industry1.png" },
+    { "id": 2, "name": "ABC Company", "image": "/industry1.png" },
+    { "id": 3, "name": "CDE Company", "image": "/industry1.png" },
+    { "id": 4, "name": "FGH Company", "image": "/industry1.png" },
+    { "id": 5, "name": "IJK Company", "image": "/industry1.png" },
+    { "id": 6, "name": "LMN Company", "image": "/industry1.png" },
+    { "id": 7, "name": "OPQ Company", "image": "/industry1.png" },
+    { "id": 8, "name": "RST Company", "image": "/industry1.png" }
+  ],
+  "workflowSteps": [
+    {
+      "id": 1,
+      "title": "Site Assessment",
+      "description": "We assess your operational needs, site conditions, and performance goals to define the right conveyor solution from the start."
+    },
+    {
+      "id": 2,
+      "title": "Engineering Plan",
+      "description": "A tailored plan that aligns engineering design, budget, and timeline for smooth project execution."
+    },
+    {
+      "id": 3,
+      "title": "On-Site Implementation",
+      "description": "On-site assembly and commissioning handled by experienced teams to ensure peak performance from day one."
+    },
+    {
+      "id": 4,
+      "title": "Operation & Maintenance",
+      "description": "Support, inspections, and spare parts supply to keep your system running at full capacity."
+    }
+  ]
+}

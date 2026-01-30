@@ -206,7 +206,7 @@ const About = () => {
           <div className="w-full mx-auto px-6 text-[#969696]">
             <div className="px-[36px] lg:max-w-[670px] mx-auto lg:mt-[140px] mt-[80px] mb-[32px] lg:mb-[40px] lg:text-center font-bold">WE EAGER TO PARTNER WITH GREAT STORYTELLER</div>
             <p className="w-full lg:max-w-[670px] mx-auto lg:text-center text-justify px-[36px] lg:px-0 mb-[80px]   lg:text-[16px] text-[14px]">
-              Founded in 2019, Parallel Studio is a Jakarta-based
+              Founded in 2019, Jasa Laksa Utama is a Jakarta-based
               post-production company that specializes in delivering
               high-quality content across a wide range of media. What began as a
               passion for enhancing TV commercials and music videos has grown

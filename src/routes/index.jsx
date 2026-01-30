@@ -3,12 +3,13 @@ import { createBrowserRouter } from 'react-router-dom';
 import Layout from '../components/Layout';
 import Home from '../pages/Home';
 import About from '../pages/About';
-import Works from '../pages/Works';
-import WorkDetail from '../pages/WorkDetail';
 import Contact from '../pages/Contact';
+import IndustriesAndCases from '../pages/IndustriesAndCases';
+import Products from '../pages/Products';
 import NotFound from '../pages/NotFound';
 import { ScrollToTop } from '../components/ScrollToTop';
 import { RouterProgress } from '../components/RouterProgress';
+import Company from '../pages/Company';
 
 export const router = createBrowserRouter([
   {
@@ -33,18 +34,23 @@ export const router = createBrowserRouter([
         loader: () => null
       },
       {
-        path: 'works',
-        element: <Works />,
+        path: 'company',
+        element: <Company />,
         loader: () => null
       },
       {
-        path: 'works/:workId/:slug',
-        element: <WorkDetail />,
-        loader: ({ params }) => params || null
+        path: 'industries-use-cases',
+        element: <IndustriesAndCases />,
+        loader: () => null
       },
       {
-        path: 'contact',
+        path: 'contact-us',
         element: <Contact />,
+        loader: () => null
+      },
+      {
+        path: 'solutions-products',
+        element: <Products />,
         loader: () => null
       },
       {

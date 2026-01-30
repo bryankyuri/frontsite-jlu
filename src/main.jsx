@@ -1,12 +1,14 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { AppProvider } from "./context/AppContext";
+import { ProductsProvider } from "./context/ProductsContext";
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 import App from './App';
 import './styles/global.scss';
 import NProgress from 'nprogress';
 import './styles/nprogress-custom.css'; // Use custom styles instead
+import './i18n/config'; // Import i18n configuration
 
 // Configure NProgress
 NProgress.configure({ 
@@ -38,16 +40,18 @@ const root = createRoot(container);
 // Render the app
 root.render(
   <AppProvider>
-    <QueryClientProvider client={queryClient}>
-      <App />
-      {/* Only show React Query DevTools in development */}
-      {process.env.NODE_ENV === 'development' && (
-        <ReactQueryDevtools 
-          initialIsOpen={false}
-          buttonPosition="bottom-right"
-        />
-      )}
-    </QueryClientProvider>
+    <ProductsProvider>
+      <QueryClientProvider client={queryClient}>
+        <App />
+        {/* Only show React Query DevTools in development */}
+        {process.env.NODE_ENV === 'development' && (
+          <ReactQueryDevtools 
+            initialIsOpen={false}
+            buttonPosition="bottom-right"
+          />
+        )}
+      </QueryClientProvider>
+    </ProductsProvider>
   </AppProvider>
 );
 

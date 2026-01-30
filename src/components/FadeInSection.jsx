@@ -4,12 +4,12 @@ import { useInView } from "react-intersection-observer";
 import { useEffect } from "react";
 
 export const FadeInSection = React.memo(
-  ({ children, delay = 0, alwaysTrigger }) => {
+  ({ children, delay = 0, alwaysTrigger, rootMargin = "50px 0px", noSlide = false }) => {
     const controls = useAnimation();
     const [ref, inView] = useInView({
       triggerOnce: alwaysTrigger ? false : true,
       threshold: 0.1, // Reduced threshold for earlier trigger
-      rootMargin: "50px 0px", // Trigger before element enters viewport
+      rootMargin: rootMargin, // Customizable root margin
     });
 
     useEffect(() => {
@@ -28,7 +28,7 @@ export const FadeInSection = React.memo(
         variants={{
           hidden: {
             opacity: 0,
-            y: 20,
+            y: noSlide ? 0 : 20,
             transition: {
               duration: 0.1,
             },

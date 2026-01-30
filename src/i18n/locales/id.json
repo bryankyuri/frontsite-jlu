@@ -1,0 +1,243 @@
+{
+  "navigation": {
+    "solutionsProducts": "Solusi & Produk",
+    "industriesUseCases": "Industri & Kasus Penggunaan",
+    "company": "Perusahaan",
+    "contactUs": "Hubungi Kami",
+    "requestQuote": "Minta Penawaran"
+  },
+  "footer": {
+    "headline": "Mari Membangun <br /> Sesuatu yang Tahan Lama",
+    "requestQuote": "Minta Penawaran",
+    "solutionsProducts": "Solusi & Produk",
+    "industriesUseCases": "Industri & Kasus Penggunaan",
+    "company": "Perusahaan",
+    "contactUs": "Hubungi Kami",
+    "privacyPolicy": "Kebijakan Privasi",
+    "copyright": "©2025, PT. Jasa Laksa Utama. Semua hak cipta dilindungi"
+  },
+  "home": {
+    "banner": {
+      "weFocusOn": "Fokus Kami Pada",
+      "headline": "Sistem Konveyor <br /> Kapasitas Tinggi Untuk <br /> Pertambangan & Industri",
+      "requestQuote": "Minta Penawaran",
+      "viewMore": "Lihat Lebih Banyak"
+    },
+    "section1": {
+      "title": "Produksi Anda <br /> Tidak Boleh Berhenti",
+      "description": "Solusi penanganan end-to-end yang dirancang untuk produktivitas dan umur panjang. Kami menghadirkan hasil yang memajukan industri."
+    },
+    "cards": {
+      "card1": {
+        "title": "Dikelola dengan Ahli",
+        "description": "Lebih dari 20+ tahun pengalaman lapangan di pelabuhan, tambang, dan lokasi industri."
+      },
+      "card2": {
+        "title": "Dukungan Penuh",
+        "description": "Dari desain hingga purna jual, kami tetap bersama Anda setelah instalasi."
+      },
+      "card3": {
+        "title": "Kinerja Terukur",
+        "description": "Sistem kami berjalan andal selama bertahun-tahun dengan ribuan jam operasional tercatat."
+      }
+    },
+    "section2": {
+      "title": "Dibangun dengan Presisi, <br /> Terbukti di Lapangan"
+    },
+    "features": {
+      "feature1": {
+        "title": "Rekayasa yang Disesuaikan",
+        "description": "Setiap sistem <highlight>dibuat khusus</highlight> untuk mencocokkan material, spesifikasi beban, dan tujuan operasional Anda."
+      },
+      "feature2": {
+        "title": "Efisiensi Throughput Tinggi",
+        "description": "Pindahkan hingga <highlight>1.500</highlight> TPH dengan aliran konsisten, tumpahan berkurang, dan pemborosan energi minimal."
+      },
+      "feature3": {
+        "title": "Keandalan Siap Proyek",
+        "description": "Dari tambang batu bara hingga terminal pelabuhan, kami telah menghadirkan kinerja dalam skala besar sejak <highlight>1995</highlight>."
+      },
+      "feature4": {
+        "title": "Dukungan End-to-End",
+        "description": "Dari konsultasi hingga commissioning, tim kami memastikan <highlight>serah terima yang lancar</highlight> tanpa masalah pasca-instalasi."
+      }
+    },
+    "products": {
+      "title": "Solusi Inti Kami",
+      "exploreAll": "Jelajahi Semua Produk →",
+      "product1": {
+        "title": "DOUBLE ROLL CRUSHER",
+        "description": "Percepat pemuatan kapal dengan tenaga kerja minimal. Percepat pemuatan kapal dengan tenaga kerja minimal."
+      },
+      "product2": {
+        "title": "VIBRATING SCREEN",
+        "description": "Maksimalkan ruang stockpile dengan penumpukan yang presisi dan aman."
+      },
+      "product3": {
+        "title": "ROLLING SCREEN",
+        "description": "Pastikan umpan yang stabil ke crusher, screen, atau proses hilir."
+      }
+    },
+    "customEPC": {
+      "title": "Proyek EPC Kustom",
+      "description": "Rekayasa penuh, fabrikasi, dan instalasi untuk sistem kompleks."
+    },
+    "customers": {
+      "title": "Dengan Siapa Kami Bekerja",
+      "stats": "<bold>50+</bold> instalasi di seluruh Indonesia. Menangani jutaan ton setiap tahunnya",
+      "viewPortfolio": "Lihat Portofolio Proyek →"
+    },
+    "strength": {
+      "title": "Sepenuhnya Diuji, Sepenuhnya Dipercaya <br /> Produk Kami Terjamin",
+      "item1": {
+        "title": "Fabrikasi & pengujian internal",
+        "description": "Semua sistem dirakit dan diuji sepenuhnya sebelum pengiriman."
+      },
+      "item2": {
+        "title": "Fokus pada QCD (Kualitas, Biaya, Pengiriman)",
+        "description": "Kami menghadirkan produk berkualitas tinggi, tepat waktu, dengan biaya yang tepat."
+      },
+      "item3": {
+        "title": "Dibangun dengan mempertimbangkan pemeliharaan",
+        "description": "Dirancang untuk akses mudah, suku cadang umum, dan perbaikan cepat."
+      },
+      "item4": {
+        "title": "Dukungan pelanggan selalu aktif",
+        "description": "Tim kami siap membantu sebelum, selama, dan setelah instalasi."
+      }
+    }
+  },
+  "company": {
+    "banner": {
+      "headline": "Mendukung Industri <br /> dengan Konveyor <br /> Rekayasa Presisi",
+      "description": "PT Jasa Laksa Utama mengkhususkan diri dalam sistem konveyor berkapasitas tinggi yang dirancang untuk berkinerja di lingkungan paling menuntut—dari lokasi pertambangan hingga terminal bongkar muat. Tujuan kami adalah menyediakan sistem yang tahan lama dan andal yang menjaga material curah tetap bergerak, membantu industri mengoptimalkan throughput dan meminimalkan downtime.",
+      "viewMore": "Lihat Lebih Banyak"
+    },
+    "story": {
+      "title": "Kisah Kami",
+      "foundingPhilosophy": "Filosofi Pendiri",
+      "paragraph1": "Didirikan pada tahun 1995, misi kami dimulai dengan ide sederhana: konveyor tidak boleh menjadi titik lemah dalam produksi. Dari sana, kami mengasah solusi yang berakar pada QCD (Kualitas, Biaya, Pengiriman), membangun reputasi kami sebagai mitra yang andal dalam otomasi industri.",
+      "paragraph2": "Selama lebih dari dua dekade, kami telah berevolusi dari membuat konveyor individual menjadi merancang jaringan konveyor berskala penuh—menghadirkan sistem yang menangani hingga 1.500 tph. Kemampuan desain, fabrikasi, dan pengujian terintegrasi kami memastikan setiap sistem meninggalkan fasilitas kami siap untuk berkinerja.",
+      "paragraph3": "Ambisi kami adalah mendorong efisiensi tidak hanya di tambang, pelabuhan, dan pusat penanganan curah Indonesia—tetapi juga di gudang, pabrik manufaktur, dan hub logistik di seluruh kawasan. Kami memperluas perangkat desain digital, sistem modular, dan layanan pemeliharaan preventif untuk membangun infrastruktur konveyor masa depan."
+    },
+    "values": {
+      "title": "Nilai-Nilai Kami",
+      "value1": {
+        "title": "Rekayasa Berorientasi Tujuan",
+        "description": "Kami fokus pada penyelesaian tantangan operasional nyata, dengan solusi yang dibangun di sekitar kebutuhan proses Anda."
+      },
+      "value2": {
+        "title": "Presisi dengan Kerendahan Hati",
+        "description": "Sementara kami memajukan rekayasa konveyor, kami tetap membumi—mendengarkan, belajar, dan beradaptasi."
+      },
+      "value3": {
+        "title": "Kerja Sama Tim & Kolaborasi Terbuka",
+        "description": "Kepercayaan memicu kemitraan kami—di dalam tim kami dan dengan klien. Kami bekerja secara terbuka dan memperlakukan setiap proyek sebagai perjalanan bersama."
+      }
+    },
+    "leadership": {
+      "title": "Kepemimpinan Kami",
+      "leader1": {
+        "name": "[NAMA CEO/PENDIRI]",
+        "position": "DIREKTUR UTAMA"
+      },
+      "leader2": {
+        "name": "[NAMA KEPALA INSINYUR]",
+        "position": "KEPALA TEKNIK"
+      },
+      "leader3": {
+        "name": "[NAMA DIREKTUR OPERASI]",
+        "position": "KEPALA MANUFAKTUR & LOGISTIK"
+      }
+    },
+    "clients": {
+      "title": "Dengan Siapa Kami Bekerja",
+      "stats": "instalasi di seluruh Indonesia. Menangani jutaan ton setiap tahunnya",
+      "viewPortfolio": "Lihat Portofolio Proyek →"
+    }
+  },
+  "industries": {
+    "banner": {
+      "title": "Industri & Kasus Penggunaan",
+      "description": "Puluhan tahun pengalaman, jutaan ton yang dipindahkan, dan sistem yang dipercaya di berbagai industri."
+    }
+  },
+  "products": {
+    "categories": {
+      "crushing": {
+        "name": "Crushing, Screening & Processing Equipment",
+        "description": "Core machinery for material size reduction, sorting, and processing in mining and bulk handling."
+      },
+      "components": {
+        "name": "Components, Parts & Accessories",
+        "description": "Spare parts, wear components, and accessories to maintain, repair, or optimize equipment performance."
+      },
+      "structural": {
+        "name": "Structural & Sampling Solutions",
+        "description": "Supportive frameworks and specialized systems for material sampling and structural integration"
+      }
+    },
+    "workflow": {
+      "title": "Permintaan khusus dari pengembangan proyek hingga operasi",
+      "subtitle": "Tim ahli kami bermitra dengan Anda di setiap langkah dari rekayasa, fabrikasi, dan instalasi untuk sistem kompleks.",
+      "step1": {
+        "title": "Penilaian Lokasi",
+        "description": "Kami menilai kebutuhan operasional, kondisi lokasi, dan tujuan kinerja Anda untuk menentukan solusi konveyor yang tepat sejak awal."
+      },
+      "step2": {
+        "title": "Rencana Rekayasa",
+        "description": "Rencana yang disesuaikan yang menyelaraskan desain rekayasa, anggaran, dan jadwal untuk pelaksanaan proyek yang lancar."
+      },
+      "step3": {
+        "title": "Implementasi di Lokasi",
+        "description": "Perakitan dan commissioning di lokasi ditangani oleh tim berpengalaman untuk memastikan kinerja puncak sejak hari pertama."
+      },
+      "step4": {
+        "title": "Operasi & Pemeliharaan",
+        "description": "Dukungan berkelanjutan, inspeksi, dan pasokan suku cadang untuk menjaga sistem Anda berjalan pada kapasitas penuh."
+      }
+    },
+    "industries": {
+      "title": "Dibangun untuk Setiap Industri",
+      "company1": "Pertambangan & Penggalian",
+      "company2": "Operasi Pelabuhan & Terminal",
+      "company3": "Pembangkit Listrik",
+      "company4": "Semen & Material Konstruksi",
+      "company5": "Baja & Metalurgi",
+      "company6": "Pertanian & Pengolahan Makanan",
+      "company7": "Kimia & Petrokimia",
+      "company8": "Pengelolaan Limbah & Daur Ulang"
+    }
+  },
+  "contact": {
+    "title": "Terhubung dengan Tim PT JLU",
+    "description": "Kami siap membantu Anda merencanakan, merancang, dan mengimplementasikan sistem konveyor yang sesuai dengan operasi Anda. Baik Anda memulai proyek baru, meningkatkan peralatan yang ada, atau mencari saran teknis, para ahli kami siap membantu.",
+    "headOffice": {
+      "title": "Kantor Pusat",
+      "address": "Jl. Husein Sastranegara No. 28, Jurumudi tangerang 15124"
+    },
+    "email": {
+      "general": {
+        "title": "Pertanyaan Umum"
+      },
+      "projects": {
+        "title": "Permintaan Proyek & Penawaran"
+      },
+      "support": {
+        "title": "Dukungan Purna Jual"
+      }
+    },
+    "phone": {
+      "title": "Telepon"
+    },
+    "businessHours": {
+      "title": "Jam Operasional",
+      "hours": "Senin – Jumat [08.00 – 17.00 WIB]"
+    },
+    "cta": {
+      "title": "Siap Memulai Proyek Anda?",
+      "description": "Minta penawaran dan tim kami akan menghubungi Anda dengan solusi yang disesuaikan untuk kebutuhan Anda.",
+      "button": "Minta Penawaran"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 import Navigation from "./Navigation";
 import Footer from "./Footer";
 import { AppContext } from "../context/AppContext";
@@ -7,10 +7,21 @@ import { PageTransition } from "./PageTransition";
 
 const Layout = () => {
   const { deviceType } = useContext(AppContext);
+  const location = useLocation();
+  console.log(deviceType)
+
+  // Define which URLs should have scroll-based header behavior
+  const urlsWithScrollLogic = ['/', '/company'];
+  const enableScrollLogic = urlsWithScrollLogic.includes(location.pathname);
+
   return (
     <div className="flex min-h-screen flex-col">
-      <Navigation deviceType={deviceType} />
-      <main className="flex-1 mt-[66px] lg:mt-[62px]">
+      <Navigation 
+        deviceType={deviceType} 
+        mobileOpacity={10} 
+        enableScrollLogic={enableScrollLogic}
+      />
+      <main className="flex-1 lg:mt-[50px]">
         <PageTransition>
           <Outlet />
         </PageTransition>

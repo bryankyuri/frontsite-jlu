@@ -10,6 +10,13 @@ export const AppProvider = ({ children }) => {
   const [isPWA, setIsPWA] = useState(false);
   const [osType, setOsType] = useState(null);
   const [browserType, setBrowserType] = useState(null);
+  const [isQuoteFormOpen, setIsQuoteFormOpen] = useState(false);
+  const [isCartProductListingActive, setIsCartProductListingActive] = useState(false);
+
+  const openQuoteForm = () => setIsQuoteFormOpen(true);
+  const closeQuoteForm = () => setIsQuoteFormOpen(false);
+  const activateCartProductListing = () => setIsCartProductListingActive(true);
+  const deactivateCartProductListing = () => setIsCartProductListingActive(false);
 
   const screenResize = useCallback(() => {
     setScreenWidth(screen.width);
@@ -121,6 +128,12 @@ export const AppProvider = ({ children }) => {
         isPWA,
         osType,
         browserType,
+        isQuoteFormOpen,
+        openQuoteForm,
+        closeQuoteForm,
+        isCartProductListingActive,
+        activateCartProductListing,
+        deactivateCartProductListing,
       }}
     >
       {isLoading && <LoadingPage />}

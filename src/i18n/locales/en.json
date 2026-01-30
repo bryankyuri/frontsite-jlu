@@ -1,0 +1,243 @@
+{
+  "navigation": {
+    "solutionsProducts": "Solutions & Products",
+    "industriesUseCases": "Industries & Use Cases",
+    "company": "Company",
+    "contactUs": "Contact Us",
+    "requestQuote": "Request a Quote"
+  },
+  "footer": {
+    "headline": "Let's Build <br /> Something That Lasts",
+    "requestQuote": "Request a Quote",
+    "solutionsProducts": "Solutions & Products",
+    "industriesUseCases": "Industries & Use Cases",
+    "company": "Company",
+    "contactUs": "Contact Us",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "©2025, PT. Jasa Laksa Utama. All rights reserved"
+  },
+  "home": {
+    "banner": {
+      "weFocusOn": "We Focus On",
+      "headline": "Conveyor Systems <br /> Built for High-Capacity <br /> Mining & Industry",
+      "requestQuote": "Request a Quote",
+      "viewMore": "View More"
+    },
+    "section1": {
+      "title": "Your Production <br /> Can't Afford Downtime",
+      "description": "End-to-end handling solutions designed for productivity and longevity. We deliver outcomes that move industries forward."
+    },
+    "cards": {
+      "card1": {
+        "title": "Expertly Managed",
+        "description": "Over 20+ years of field experience across ports, mines, and industrial sites."
+      },
+      "card2": {
+        "title": "Full-Scope Support",
+        "description": "From design to after-sales, we stay with you beyond installation."
+      },
+      "card3": {
+        "title": "Measurable Performance",
+        "description": "Our systems run reliably for years with thousands of operational hours logged."
+      }
+    },
+    "section2": {
+      "title": "Built on Precision, <br /> Proven in the Field"
+    },
+    "features": {
+      "feature1": {
+        "title": "Tailored Engineering",
+        "description": "Every system is <highlight>custom-built</highlight> to match your material, load specs, and operational goals."
+      },
+      "feature2": {
+        "title": "High-Throughput Efficiency",
+        "description": "Move up to <highlight>1,500</highlight> TPH with consistent flow, reduced spillage, and minimal energy waste."
+      },
+      "feature3": {
+        "title": "Project-Ready Reliability",
+        "description": "From coal mines to port terminals we've delivered performance at scale since <highlight>1995</highlight>."
+      },
+      "feature4": {
+        "title": "End-to-End Support",
+        "description": "From consultation to commissioning, our team ensures a <highlight>smooth handoff</highlight> with no post-install headaches."
+      }
+    },
+    "products": {
+      "title": "Our Core Solutions",
+      "exploreAll": "Explore All Products →",
+      "product1": {
+        "title": "DOUBLE ROLL CRUSHER",
+        "description": "Accelerate vessel loading with minimal manpower. Accelerate vessel loading with minimal manpower."
+      },
+      "product2": {
+        "title": "VIBRATING SCREEN",
+        "description": "Maximize stockpile space with precise, safe stacking. Maximize stockpile space with precise, safe stacking."
+      },
+      "product3": {
+        "title": "ROLLING SCREEN",
+        "description": "Ensure steady feed to crushers, screens, or downstream processes."
+      }
+    },
+    "customEPC": {
+      "title": "Custom EPC Projects",
+      "description": "Full engineering, fabrication, and install for complex systems."
+    },
+    "customers": {
+      "title": "Who We Work With",
+      "stats": "<bold>50+</bold> installations across Indonesia. Handling millions of tons annually",
+      "viewPortfolio": "View Project Portofolio →"
+    },
+    "strength": {
+      "title": "Fully Tested, Fully Trusted <br /> Our Products Guaranteed",
+      "item1": {
+        "title": "In-house fabrication& testing",
+        "description": "All systems are fully assembled and tested before shipment."
+      },
+      "item2": {
+        "title": "QCD-focused (Quality, Cost, Delivery)",
+        "description": "We deliver high-quality products, on time, at the right cost."
+      },
+      "item3": {
+        "title": "Built with maintenance in mind",
+        "description": "Engineered for easy access, common parts, and fast repairs."
+      },
+      "item4": {
+        "title": "Always-on customer support",
+        "description": "Our team is ready to assist before, during, and after installation."
+      }
+    }
+  },
+  "company": {
+    "banner": {
+      "headline": "Powering Industries <br /> with Precision-Engineered <br /> Conveyors",
+      "description": "PT Jasa Laksa Utama specializes in high-capacity conveyor systems designed to perform in the most demanding settings—from mining sites to loading terminals. Our goal is to provide durable, reliable systems that keep bulk materials moving, helping industries optimize throughput and minimize downtime.",
+      "viewMore": "View More"
+    },
+    "story": {
+      "title": "Our Story",
+      "foundingPhilosophy": "Founding Philosophy",
+      "paragraph1": "Founded in 1995, our mission began with a simple idea: conveyors should never be the weak link in production. From that, we honed solutions rooted in QCD (Quality, Cost, Delivery), forging our reputation as reliable partners in industrial automation.",
+      "paragraph2": "Over two decades, we've evolved from crafting individual conveyors to engineering full-scale conveyor networks—delivering systems that handle up to 1,500 tph. Our integrated design, fabrication, and testing capabilities ensure every system leaves our facility ready to perform.",
+      "paragraph3": "Our ambition is to drive efficiency not just in Indonesia's mines, ports, and bulk handling centers—but in warehouses, manufacturing plants, and logistics hubs region-wide. We're expanding our digital design toolkit, modular systems, and preventative maintenance services to build the conveyor infrastructure of tomorrow."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": {
+        "title": "Purpose-Driven Engineering",
+        "description": "We focus on solving real operational challenges, with solutions built around your process requirements."
+      },
+      "value2": {
+        "title": "Precision with Humility",
+        "description": "While we advance conveyor engineering, we remain grounded—listening, learning, and adapting."
+      },
+      "value3": {
+        "title": "Teamwork & Open Collaboration",
+        "description": "Trust fuels our partnerships—within our team and with clients. We work openly and treat every project as a shared journey."
+      }
+    },
+    "leadership": {
+      "title": "Our Leadership",
+      "leader1": {
+        "name": "[CEO/FOUNDER NAME]",
+        "position": "MANAGING DIRECTOR"
+      },
+      "leader2": {
+        "name": "[CHIEF ENGINEER NAME]",
+        "position": "HEAD OF ENGINEERING"
+      },
+      "leader3": {
+        "name": "[OPERATIONS DIRECTOR NAME]",
+        "position": "HEAD OF MANUFACTURING & LOGISTICS"
+      }
+    },
+    "clients": {
+      "title": "Who We Work With",
+      "stats": "installations across Indonesia. Handling millions of tons annually",
+      "viewPortfolio": "View Project Portofolio →"
+    }
+  },
+  "industries": {
+    "banner": {
+      "title": "Industries & Use Cases",
+      "description": "Decades of experience, millions of tons moved, and systems trusted across multiple industries."
+    }
+  },
+  "products": {
+    "categories": {
+      "crushing": {
+        "name": "Crushing, Screening & Processing Equipment",
+        "description": "Core machinery for material size reduction, sorting, and processing in mining and bulk handling."
+      },
+      "components": {
+        "name": "Components, Parts & Accessories",
+        "description": "Spare parts, wear components, and accessories to maintain, repair, or optimize equipment performance."
+      },
+      "structural": {
+        "name": "Structural & Sampling Solutions",
+        "description": "Supportive frameworks and specialized systems for material sampling and structural integration"
+      }
+    },
+    "workflow": {
+      "title": "Custom request from project development to operation",
+      "subtitle": "Our expert team partners with you every step from engineering, fabrication, and install for complex systems.",
+      "step1": {
+        "title": "Site Assessment",
+        "description": "We assess your operational needs, site conditions, and performance goals to define the right conveyor solution from the start."
+      },
+      "step2": {
+        "title": "Engineering Plan",
+        "description": "A tailored plan that aligns engineering design, budget, and timeline for smooth project execution."
+      },
+      "step3": {
+        "title": "On-Site Implementation",
+        "description": "On-site assembly and commissioning handled by experienced teams to ensure peak performance from day one."
+      },
+      "step4": {
+        "title": "Operation & Maintenance",
+        "description": "Ongoing support, inspections, and spare parts supply to keep your system running at full capacity."
+      }
+    },
+    "industries": {
+      "title": "Built For Every Industry",
+      "company1": "Mining & Quarrying",
+      "company2": "Port & Terminal Operations",
+      "company3": "Power Generation",
+      "company4": "Cement & Construction Materials",
+      "company5": "Steel & Metallurgy",
+      "company6": "Agriculture & Food Processing",
+      "company7": "Chemical & Petrochemical",
+      "company8": "Waste Management & Recycling"
+    }
+  },
+  "contact": {
+    "title": "Connect with the PT JLU Team",
+    "description": "We're here to help you plan, design, and implement conveyor systems that fit your operation perfectly. Whether you're starting a new project, upgrading existing equipment, or looking for technical advice, our experts are ready to assist.",
+    "headOffice": {
+      "title": "Head Office",
+      "address": "Jl. Husein Sastranegara No. 28, Jurumudi tangerang 15124"
+    },
+    "email": {
+      "general": {
+        "title": "General Inquiries"
+      },
+      "projects": {
+        "title": "Project Requests & Quotes"
+      },
+      "support": {
+        "title": "After-Sales Support"
+      }
+    },
+    "phone": {
+      "title": "Phone"
+    },
+    "businessHours": {
+      "title": "Business Hours",
+      "hours": "Monday – Friday [08.00 – 17.00 WIB]"
+    },
+    "cta": {
+      "title": "Ready to Start Your Project?",
+      "description": "Request a quote and our team will get back to you with a tailored solution for your needs.",
+      "button": "Request a Quote"
+    }
+  }
+}
