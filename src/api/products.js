@@ -1,14 +1,73 @@
 import axios from 'axios';
 
-const API_BASE_URL = '/data'; // For development with public folder
+const API_BASE_URL = import.meta.env.VITE_REACT_APP_API_URL || 'http://localhost:8000/api';
+
+// Category mapping from backend full names to frontend IDs
+const CATEGORY_MAP = {
+  'Crushing, Screening & Processing Equipment': 'crushing',
+  'Components, Parts & Accessories': 'components',
+  'Structural & Sampling Solutions': 'structural'
+};
+
+// Category information for frontend
+const CATEGORY_INFO = {
+  'crushing': {
+    name: 'Crushing, Screening & Processing Equipment',
+    description: 'Core machinery for material size reduction, sorting, and processing in mining and bulk handling.'
+  },
+  'components': {
+    name: 'Components, Parts & Accessories',
+    description: 'Spare parts, wear components, and accessories to maintain, repair, or optimize equipment performance.'
+  },
+  'structural': {
+    name: 'Structural & Sampling Solutions',
+    description: 'Supportive frameworks and specialized systems for material sampling and structural integration'
+  }
+};
 
 /**
  * Fetch all product categories with their products
  */
 export const fetchProductCategories = async () => {
   try {
-    const response = await axios.get(`${API_BASE_URL}/products.json`);
-    return response.data.categories;
+    const response = await axios.get(`${API_BASE_URL}/public/products`);
+    
+    if (!response.data.success) {
+      throw new Error('Failed to fetch products');
+    }
+    
+    // Transform flat products list into categories structure
+    const categoriesMap = new Map();
+    
+    response.data.data.forEach(product => {
+      // Use replace for regex pattern (replaceAll doesn't support regex in some browsers)
+      const categoryId = CATEGORY_MAP[product.category] || product.category.toLowerCase().replace(/[^a-z]/g, '');
+      
+      if (!categoriesMap.has(categoryId)) {
+        categoriesMap.set(categoryId, {
+          id: categoryId,
+          name: CATEGORY_INFO[categoryId]?.name || product.category,
+          description: CATEGORY_INFO[categoryId]?.description || '',
+          products: []
+        });
+      }
+      
+      categoriesMap.get(categoryId).products.push({
+        id: product.id,
+        name: product.name,
+        capacity: product.capacity || '',
+        detailSpecs: product.detailSpecs,
+        images: product.images || [],
+        tags: product.tags || [],
+        isExpandable: true
+      });
+    });
+    
+    // Return in specific order
+    const order = ['crushing', 'components', 'structural'];
+    return order
+      .filter(id => categoriesMap.has(id))
+      .map(id => categoriesMap.get(id));
   } catch (error) {
     console.error('Error fetching product categories:', error);
     throw error;
@@ -20,8 +79,8 @@ export const fetchProductCategories = async () => {
  */
 export const fetchProductsByCategory = async (categoryId) => {
   try {
-    const response = await axios.get(`${API_BASE_URL}/products.json`);
-    const category = response.data.categories.find(cat => cat.id === categoryId);
+    const categories = await fetchProductCategories();
+    const category = categories.find(cat => cat.id === categoryId);
     return category ? category.products : [];
   } catch (error) {
     console.error(`Error fetching products for category ${categoryId}:`, error);
@@ -34,9 +93,9 @@ export const fetchProductsByCategory = async (categoryId) => {
  */
 export const fetchProductById = async (productId) => {
   try {
-    const response = await axios.get(`${API_BASE_URL}/products.json`);
-    for (const category of response.data.categories) {
-      const product = category.products.find(p => p.id === parseInt(productId));
+    const categories = await fetchProductCategories();
+    for (const category of categories) {
+      const product = category.products.find(p => p.id === Number.parseInt(productId, 10));
       if (product) {
         return { ...product, categoryId: category.id };
       }
@@ -49,27 +108,17 @@ export const fetchProductById = async (productId) => {
 };
 
 /**
- * Fetch industries data
+ * Fetch industries data (kept for backward compatibility)
  */
 export const fetchIndustries = async () => {
-  try {
-    const response = await axios.get(`${API_BASE_URL}/products.json`);
-    return response.data.industries;
-  } catch (error) {
-    console.error('Error fetching industries:', error);
-    throw error;
-  }
+  // Return empty array as industries are now hardcoded in Products.jsx
+  return [];
 };
 
 /**
- * Fetch workflow steps
+ * Fetch workflow steps (kept for backward compatibility)
  */
 export const fetchWorkflowSteps = async () => {
-  try {
-    const response = await axios.get(`${API_BASE_URL}/products.json`);
-    return response.data.workflowSteps;
-  } catch (error) {
-    console.error('Error fetching workflow steps:', error);
-    throw error;
-  }
+  // Return empty array as workflow steps are now hardcoded in Products.jsx
+  return [];
 };

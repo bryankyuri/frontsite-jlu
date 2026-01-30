@@ -1,4 +1,4 @@
-import React, { useState, useContext, useEffect } from "react";
+import React, { useState, useContext } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
@@ -6,7 +6,7 @@ import { useTranslation } from "react-i18next";
 import styles from "../styles/Home.module.scss";
 import { AppContext } from "../context/AppContext";
 import { FadeInSection } from "../components/FadeInSection";
-import { useGoogleAnalytics } from "../hooks/useGoogleAnalytics";
+import { useProjects } from "../hooks/useProjectsData";
 import "swiper/css";
 import "swiper/css/pagination";
 
@@ -14,30 +14,10 @@ const IndustriesAndCases = () => {
   const { isMobile } = useContext(AppContext);
   const { t, i18n } = useTranslation();
   const [expandedId, setExpandedId] = useState(0);
-  const [projects, setProjects] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
 
-  // Initialize basic Google Analytics page tracking
-  useGoogleAnalytics();
 
-  // Fetch projects from API
-  useEffect(() => {
-    const fetchProjects = async () => {
-      try {
-        const response = await fetch(`${import.meta.env.VITE_API_URL}/public/projects`);
-        const data = await response.json();
-        if (data.success && data.data) {
-          setProjects(data.data);
-        }
-      } catch (error) {
-        console.error('Failed to fetch projects:', error);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-
-    fetchProjects();
-  }, []);
+  // Fetch projects using react-query hook
+  const { data: projects = [], isLoading, error } = useProjects();
 
   const toggleExpand = (id) => {
     setExpandedId(expandedId === id ? null : id);
@@ -66,6 +46,10 @@ const IndustriesAndCases = () => {
             {isLoading ? (
               <div className="text-center py-12">
                 <p className="text-[14px] text-[#323232]">Loading projects...</p>
+              </div>
+            ) : error ? (
+              <div className="text-center py-12">
+                <p className="text-[14px] text-[#F73B30]">Failed to load projects. Please try again later.</p>
               </div>
             ) : projects.length === 0 ? (
               <div className="text-center py-12">
@@ -174,14 +158,15 @@ const IndustriesAndCases = () => {
                               <Swiper
                                 modules={[Pagination]}
                                 spaceBetween={12}
-                                slidesPerView={2.5}
+                                slidesPerView={project.images.length < 3 ? project.images.length : 2.5}
                                 pagination={{
                                   clickable: true,
                                   bulletClass: "swiper-pagination-bullet",
                                   bulletActiveClass:
                                     "swiper-pagination-bullet-active",
                                 }}
-                                className="project-images-swiper-mobile"
+                                watchSlidesProgress={true}
+                                className="project-images-swiper"
                               >
                                 {project.images.map((image, idx) => (
                                   <SwiperSlide key={idx}>
@@ -226,13 +211,14 @@ const IndustriesAndCases = () => {
                             <Swiper
                               modules={[Pagination]}
                               spaceBetween={12}
-                              slidesPerView={1.5}
+                              slidesPerView={project.images.length === 1 ? 1 : 1.5}
                               pagination={{
                                 clickable: true,
                                 bulletClass: "swiper-pagination-bullet",
                                 bulletActiveClass:
                                   "swiper-pagination-bullet-active",
                               }}
+                              watchSlidesProgress={true}
                               className="project-images-swiper-mobile"
                             >
                               {project.images.map((image, idx) => (

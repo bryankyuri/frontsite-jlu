@@ -276,25 +276,26 @@ const ProductSidebar = ({ products }) => {
                     className="overflow-hidden border-t-[1px] pt-4"
                   >
                     <div className="px-4 pb-3 pt-1">
-                      <p className="text-[12px] text-[#00000080] leading-[150%] mb-2">
-                        <span className="font-semibold">Capacity:</span>{" "}
-                        {product.capacity}
-                      </p>
                       {product.detailSpecs && (
                         <>
-                          <p className="text-[12px] text-[#00000080] leading-[150%] mb-2">
-                            {expandedSpecs.includes(product.id)
-                              ? product.detailSpecs
-                              : `${product.detailSpecs.substring(0, 100)}...`}
-                          </p>
-                          <button
-                            onClick={() => toggleSpecExpansion(product.id)}
-                            className="text-[12px] text-[#F73B30] font-medium hover:underline"
-                          >
-                            {expandedSpecs.includes(product.id)
-                              ? "Show less"
-                              : "Read more"}
-                          </button>
+                          <div 
+                            className="text-[12px] text-[#00000080] leading-[150%] mb-2"
+                            dangerouslySetInnerHTML={{ 
+                              __html: expandedSpecs.includes(product.id) || product.detailSpecs.length <= 100
+                                ? product.detailSpecs
+                                : `${product.detailSpecs.substring(0, 100)}...`
+                            }}
+                          />
+                          {product.detailSpecs.length > 100 && (
+                            <button
+                              onClick={() => toggleSpecExpansion(product.id)}
+                              className="text-[12px] text-[#F73B30] font-medium hover:underline"
+                            >
+                              {expandedSpecs.includes(product.id)
+                                ? "Show less"
+                                : "Read more"}
+                            </button>
+                          )}
                         </>
                       )}
                     </div>

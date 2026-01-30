@@ -12,6 +12,7 @@ import {
   fetchVideoBanners,
   fetchWorks,
 } from "../api/index";
+import { useProductCategories } from "../hooks/useProductsData";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import styles from "../styles/Home.module.scss";
@@ -48,27 +49,41 @@ const Home = () => {
     });
   };
 
-  // Products data
-  const products = [
-    {
-      id: 1,
-      title: t("home.products.product1.title"),
-      description: t("home.products.product1.description"),
-      image: "/product1.png",
-    },
-    {
-      id: 2,
-      title: t("home.products.product2.title"),
-      description: t("home.products.product2.description"),
-      image: "/product2.png",
-    },
-    {
-      id: 3,
-      title: t("home.products.product3.title"),
-      description: t("home.products.product3.description"),
-      image: "/product3.png",
-    },
-  ];
+  // Fetch products from API
+  const { data: productCategories = [], isLoading: isLoadingProducts } = useProductCategories();
+  
+  // Get top 3 products ordered by display_order from all categories
+  const products = React.useMemo(() => {
+    const allProducts = productCategories.flatMap(category => 
+      category.products || []
+    );
+    
+    // Helper function to strip HTML tags and get plain text
+    const stripHtml = (html) => {
+      if (!html) return '';
+      const tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || '';
+    };
+    
+    // Sort by display_order and get top 3
+    return allProducts
+      .sort((a, b) => (a.display_order || 0) - (b.display_order || 0))
+      .slice(0, 3)
+      .map(product => {
+        const plainText = stripHtml(product.detailSpecs);
+        const truncatedDescription = plainText.length > 100 
+          ? plainText.substring(0, 100) + '...' 
+          : plainText;
+        
+        return {
+          id: product.id,
+          title: product.name,
+          description: truncatedDescription,
+          image: product.thumbnail?.[0] || product.images?.[0] || '/product1.png',
+        };
+      });
+  }, [productCategories]);
 
   const strength = [
     {
@@ -404,15 +419,17 @@ const Home = () => {
                 endColor="#242021"
               />
               {!isMobile && (
-                <motion.button
-                  className="rounded-[4px] border border-[#F73B30] text-[#242021] font-alter font-medium h-[51px] px-6 flex items-center justify-center hover:bg-[#F73B30] hover:text-white transition-colors"
-                  initial={{ opacity: 0, x: 20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: 1.2 }}
-                >
-                  {t("home.products.exploreAll")}
-                </motion.button>
+                <Link to="/solutions-products">
+                  <motion.button
+                    className="rounded-[4px] border border-[#F73B30] text-[#242021] font-alter font-medium h-[51px] px-6 flex items-center justify-center hover:bg-[#F73B30] hover:text-white transition-colors"
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6, delay: 1.2 }}
+                  >
+                    {t("home.products.exploreAll")}
+                  </motion.button>
+                </Link>
               )}
             </div>
             <motion.div
@@ -422,19 +439,25 @@ const Home = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 1.8 }}
             >
-              {/* Desktop Grid View */}
-              {!isMobile && (
-                <div className="grid grid-cols-3 gap-6">
-                  {products.map((product) => (
-                    <div
-                      key={product.id}
+              {isLoadingProducts ? (
+                <div className="text-center py-12">
+                  <p className="text-[#323232]">{t("common.loading")}</p>
+                </div>
+              ) : (
+                <>
+                  {/* Desktop Grid View */}
+                  {!isMobile && (
+                    <div className="grid grid-cols-3 gap-6">
+                      {products.map((product) => (
+                        <div
+                          key={product.id}
                       className="flex flex-col bg-white group cursor-pointer"
                     >
-                      <div className="w-full aspect-square bg-[#EBE8E1] rounded-[8px] mb-6 overflow-hidden flex items-center justify-center px-12">
+                      <div className="w-full aspect-square bg-[#EBE8E1] rounded-[8px] mb-6 overflow-hidden flex items-center justify-center">
                         <img
                           src={product.image}
                           alt={product.title}
-                          className="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-300"
+                          className="w-full h-full object-contain p-12 group-hover:scale-105 transition-transform duration-300"
                         />
                       </div>
                       <h3 className="text-[20px] font-medium text-[#242021] mb-6 leading-[110%] pb-6 border-b border-[#32323233]">
@@ -490,11 +513,15 @@ const Home = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.6, delay: 0.8 }}
                   >
-                    <button className="rounded-[4px] border border-[#F73B30] text-[#F73B30] font-alter font-medium h-[51px] w-full max-w-[343px] flex items-center justify-center">
-                      {t("home.products.exploreAll")}
-                    </button>
+                    <Link to="/solutions-products" className="w-full max-w-[343px]">
+                      <button className="rounded-[4px] border border-[#F73B30] text-[#F73B30] font-alter font-medium h-[51px] w-full flex items-center justify-center">
+                        {t("home.products.exploreAll")}
+                      </button>
+                    </Link>
                   </motion.div>
                 </>
+              )}
+              </>
               )}
             </motion.div>
           </div>
@@ -605,9 +632,11 @@ const Home = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 1.2 }}
             >
-              <button className="rounded-[4px] border border-[#F73B30] text-[#242021] font-alter font-medium h-[51px] px-[16px] flex items-center justify-center hover:bg-[#F73B30] hover:text-white transition-colors">
-                {t("home.customers.viewPortfolio")}
-              </button>
+              <Link to="/industries-use-cases">
+                <button className="rounded-[4px] border border-[#F73B30] text-[#242021] font-alter font-medium h-[51px] px-[16px] flex items-center justify-center hover:bg-[#F73B30] hover:text-white transition-colors">
+                  {t("home.customers.viewPortfolio")}
+                </button>
+              </Link>
             </motion.div>
           </div>
         </div>
