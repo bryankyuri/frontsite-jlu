@@ -12,7 +12,7 @@ import Footer from '../components/Footer';
 import { useGoogleAnalytics } from '../hooks/useGoogleAnalytics';
 
 const Products = () => {
-  const { isMobile, isCartProductListingActive } = useContext(AppContext);
+  const { isMobile, isCartProductListingActive, openQuoteForm } = useContext(AppContext);
   const { activeCategory, selectedProduct, setActiveCategory, setSelectedProduct } = useProducts();
   const { t } = useTranslation();
   const [cartProducts, setCartProducts] = useState([]);

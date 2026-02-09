@@ -56,9 +56,11 @@ export const fetchProductCategories = async () => {
         id: product.id,
         name: product.name,
         capacity: product.capacity || '',
+        highlightDescription: product.highlight_description || '',
         detailSpecs: product.detailSpecs,
         images: product.images || [],
         tags: product.tags || [],
+        display_order: product.display_order || 0,
         isExpandable: true
       });
     });

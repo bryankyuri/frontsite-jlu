@@ -2,6 +2,7 @@ import React, { useState, useContext, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { AppContext } from "../context/AppContext";
+import SendQuoteOptionsModal from "./SendQuoteOptionsModal";
 
 const QuoteRequestSidebar = () => {
   const { isQuoteFormOpen, closeQuoteForm, isMobile, activateCartProductListing, deactivateCartProductListing } = useContext(AppContext);
@@ -18,6 +19,7 @@ const QuoteRequestSidebar = () => {
   });
 
   const [selectedProducts, setSelectedProducts] = useState([]);
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   // Load cart products from localStorage
   useEffect(() => {
@@ -144,31 +146,23 @@ const QuoteRequestSidebar = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // Build WhatsApp message
-    let message = `*Quote Request*\n\n`;
-    message += `*Name:* ${formData.fullName}\n`;
-    message += `*Company:* ${formData.companyName}\n`;
-    message += `*Email:* ${formData.email}\n`;
-    message += `*Phone:* ${formData.phoneNumber}\n`;
-    message += `*Job Role:* ${formData.jobRole}\n\n`;
-
-    if (selectedProducts.length > 0) {
-      message += `*Selected Products:*\n`;
-      selectedProducts.forEach((product) => {
-        message += `- ${product.name}\n`;
-      });
+    if (!formData.agreeToTerms) {
+      alert('Please agree to the terms and conditions');
+      return;
     }
 
-    // WhatsApp number - replace with actual number
-    const whatsappNumber = "6281234567890"; // Replace with actual WhatsApp number
-    const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+    if (selectedProducts.length === 0) {
+      alert('Please select at least one product');
+      return;
+    }
 
-    // Open WhatsApp
-    window.open(whatsappUrl, "_blank");
+    // Open modal to choose send method
+    setIsModalOpen(true);
+  };
 
-    // Close sidebar and reset form
-    closeQuoteForm();
+  const handleSendComplete = () => {
+    setIsModalOpen(false);
+    // Reset form after successful send
     setFormData({
       fullName: "",
       companyName: "",
@@ -177,6 +171,8 @@ const QuoteRequestSidebar = () => {
       jobRole: "",
       agreeToTerms: false,
     });
+    // Close the quote form
+    closeQuoteForm();
   };
 
   return (
@@ -498,6 +494,17 @@ const QuoteRequestSidebar = () => {
               </form>
             </div>
           </motion.div>
+
+          {/* Send Options Modal */}
+          <SendQuoteOptionsModal
+            isOpen={isModalOpen}
+            onClose={() => setIsModalOpen(false)}
+            formData={formData}
+            selectedProducts={selectedProducts}
+            targetEmail="projects@jasalaksautama.co.id"
+            targetWhatsApp="6282117838346"
+            onSendComplete={handleSendComplete}
+          />
         </>
       )}
     </AnimatePresence>

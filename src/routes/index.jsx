@@ -6,6 +6,7 @@ import About from '../pages/About';
 import Contact from '../pages/Contact';
 import IndustriesAndCases from '../pages/IndustriesAndCases';
 import Products from '../pages/Products';
+import Services from '../pages/Services';
 import NotFound from '../pages/NotFound';
 import { ScrollToTop } from '../components/ScrollToTop';
 import { RouterProgress } from '../components/RouterProgress';
@@ -51,6 +52,11 @@ export const router = createBrowserRouter([
       {
         path: 'solutions-products',
         element: <Products />,
+        loader: () => null
+      },
+      {
+        path: 'services',
+        element: <Services />,
         loader: () => null
       },
       {

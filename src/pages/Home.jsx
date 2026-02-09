@@ -71,15 +71,23 @@ const Home = () => {
       .sort((a, b) => (a.display_order || 0) - (b.display_order || 0))
       .slice(0, 3)
       .map(product => {
-        const plainText = stripHtml(product.detailSpecs);
-        const truncatedDescription = plainText.length > 100 
-          ? plainText.substring(0, 100) + '...' 
-          : plainText;
+        // Use highlight description if available, otherwise fall back to detail specs
+        let description = '';
+        if (product.highlightDescription) {
+          description = product.highlightDescription.length > 100 
+            ? product.highlightDescription.substring(0, 100) + '...' 
+            : product.highlightDescription;
+        } else {
+          const plainText = stripHtml(product.detailSpecs);
+          description = plainText.length > 100 
+            ? plainText.substring(0, 100) + '...' 
+            : plainText;
+        }
         
         return {
           id: product.id,
           title: product.name,
-          description: truncatedDescription,
+          description: description,
           image: product.thumbnail?.[0] || product.images?.[0] || '/product1.png',
         };
       });
