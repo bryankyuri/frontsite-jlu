@@ -142,7 +142,7 @@ export default defineConfig({
     strictPort: true, // Don't try another port if 3000 is in use
     hmr: true, // Enable Hot Module Replacement for auto-refresh
     cors: true, // Enable CORS
-    allowedHosts: ['https://parallelstudio.asia', 'localhost'], // Add this line
+    allowedHosts: ['jasalaksautama.co.id', 'staging.jasalaksautama.co.id', 'localhost'], // Add this line
   },
   build: {
     outDir: 'dist',
